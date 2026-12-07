@@ -72,7 +72,37 @@
     .get { padding: 20px; }
     .shots { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   }
-</style></head><body><div class="nav"><div class="in"><a class="brand" href="index.html"><img src="icon.png" alt="">InkScroll</a><a class="link" href="index.html#get">Get the app</a><a class="link" href="terms.html">Terms</a><a class="link" href="privacy.html">Privacy</a><a class="link" href="copyright.html">Copyright</a><a class="link" href="child-safety.html">Child Safety</a><a class="link" href="delete-account.html">Delete Account</a></div></div>
+
+  .gold { --gold: #f2b84b; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; color: #f2b84b; font-weight: 700;
+          background: rgba(242,184,75,0.14); border: 1px solid rgba(242,184,75,0.55);
+          border-radius: 999px; padding: 3px 12px; font-size: 14px; white-space: nowrap; }
+  .chip.big { font-size: 20px; padding: 6px 18px; }
+  .promo { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; text-decoration: none;
+           color: var(--text); background: var(--card); border: 1px solid rgba(242,184,75,0.45);
+           border-radius: 14px; padding: 14px 18px; margin: 0 0 28px; }
+  .promo:hover { border-color: #f2b84b; }
+  .fhero { padding: 48px 0 24px; }
+  .fhero h1 { font-size: 40px; line-height: 1.12; letter-spacing: -0.5px; margin: 16px 0 10px; }
+  .fhero h1 span { color: #f2b84b; }
+  .fhero .lead { font-size: 18px; color: var(--muted); max-width: 640px; }
+  .perks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 8px 0 8px; }
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 14px; }
+  .steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line);
+              border-radius: 14px; padding: 18px 20px 18px 64px; position: relative; }
+  .steps li::before { content: counter(step); position: absolute; left: 18px; top: 16px; width: 32px;
+                      height: 32px; border-radius: 50%; background: var(--accent); color: #fff;
+                      font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .steps h3 { margin: 0 0 6px; font-size: 17px; color: #fff; }
+  .steps p { margin: 0; color: var(--muted); }
+  .steps .stores { margin-top: 12px; }
+  .fine { color: var(--muted); font-size: 14px; }
+  .fine li { margin: 6px 0; }
+  @media (max-width: 760px) {
+    .fhero h1 { font-size: 30px; }
+    .perks { grid-template-columns: 1fr; }
+  }
+</style></head><body><div class="nav"><div class="in"><a class="brand" href="index.html"><img src="icon.png" alt="">InkScroll</a><a class="link" href="index.html#get">Get the app</a><a class="link" href="founders.html">Founders</a><a class="link" href="terms.html">Terms</a><a class="link" href="privacy.html">Privacy</a><a class="link" href="copyright.html">Copyright</a><a class="link" href="child-safety.html">Child Safety</a><a class="link" href="delete-account.html">Delete Account</a></div></div>
 <main class="home">
 <section class="hero">
   <div>
@@ -86,6 +116,12 @@
   </div>
   <img class="shot" src="img/shot-discovery.jpg" alt="InkScroll Discovery tab: a full-screen comic page with genre filters above it" width="540" height="960">
 </section>
+
+<a class="promo" href="founders.html">
+  <span class="chip">&#127895; Founder</span>
+  <span><b>Comic or zine creator?</b> Our first creators get a permanent Founder badge.
+  See how to claim yours &rarr;</span>
+</a>
 
 <h2>What InkScroll does</h2>
 <div class="grid">
@@ -106,7 +142,7 @@
   page, as a vertical strip, or from a PDF, with links to your own Ko-fi, Patreon or shop on your
   profile. InkScroll takes no cut, and you keep ownership of your work.</p>
   <div class="stores"><a class="btn" href="https://apps.apple.com/app/id6830291674">Download on the App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.inkscroll.app">Get it on Google Play</a></div>
-  <p class="avail">For ages 18 and over. Not yet available in the European Union or mainland China.</p>
+  <p class="avail">For ages 18 and over. Not available in mainland China.</p>
   <div class="shots"><img src="img/shot-discovery.jpg" alt="InkScroll Discovery tab: a full-screen comic page with genre filters above it" width="540" height="960" loading="lazy"><img src="img/shot-genres.jpg" alt="Browsing indie comics by genre in InkScroll" width="540" height="960" loading="lazy"></div>
 </section>
 

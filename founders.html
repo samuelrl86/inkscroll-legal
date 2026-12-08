@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InkScroll Founders — claim your badge</title><meta name="description" content="Our first comic and zine creators get a permanent Founder badge on InkScroll. Sign up, post a comic, and email us your username."><link rel="icon" href="favicon.png" type="image/png"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InkScroll Founders — claim your badge</title><meta name="description" content="Our first comic and zine creators get a permanent Founder badge on InkScroll. Sign up, post a comic, and email us your username."><meta property="og:type" content="website"><meta property="og:title" content="InkScroll Founders — claim your badge"><meta property="og:description" content="Our first comic and zine creators get a permanent Founder badge on InkScroll. Sign up, post a comic, and email us your username."><meta property="og:image" content="https://darkware.us/img/founders-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://darkware.us/founders.html"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://darkware.us/img/founders-og.jpg"><link rel="icon" href="favicon.png" type="image/png"><style>
   :root { --bg: #0d1117; --card: #1a1f2e; --line: #2a2f3e; --accent: #6c63ff;
           --text: #e9eaf0; --muted: #9a9db0; --accent-soft: rgba(108,99,255,0.16); }
   * { box-sizing: border-box; }
@@ -82,7 +82,9 @@
            color: var(--text); background: var(--card); border: 1px solid rgba(242,184,75,0.45);
            border-radius: 14px; padding: 14px 18px; margin: 0 0 28px; }
   .promo:hover { border-color: #f2b84b; }
-  .fhero { padding: 48px 0 24px; }
+  .fhero { padding: 40px 0 24px; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 28px; align-items: center; }
+  .fphone { justify-self: center; width: 300px; max-width: 100%; height: auto; }
+  #how { scroll-margin-top: 80px; }
   .fhero h1 { font-size: 40px; line-height: 1.12; letter-spacing: -0.5px; margin: 16px 0 10px; }
   .fhero h1 span { color: #f2b84b; }
   .fhero .lead { font-size: 18px; color: var(--muted); max-width: 640px; }
@@ -99,17 +101,23 @@
   .fine { color: var(--muted); font-size: 14px; }
   .fine li { margin: 6px 0; }
   @media (max-width: 760px) {
+    .fhero { grid-template-columns: 1fr; }
+    .fphone { width: 240px; }
     .fhero h1 { font-size: 30px; }
     .perks { grid-template-columns: 1fr; }
   }
 </style></head><body><div class="nav"><div class="in"><a class="brand" href="index.html"><img src="icon.png" alt="">InkScroll</a><a class="link" href="index.html#get">Get the app</a><a class="link" href="founders.html">Founders</a><a class="link" href="terms.html">Terms</a><a class="link" href="privacy.html">Privacy</a><a class="link" href="copyright.html">Copyright</a><a class="link" href="child-safety.html">Child Safety</a><a class="link" href="delete-account.html">Delete Account</a></div></div>
 <main class="home">
 <section class="fhero">
+  <div>
   <span class="chip big">&#127895; Founder</span>
   <h1>Become one of InkScroll&rsquo;s <span>Founders</span>.</h1>
   <p class="lead">InkScroll is a new, free app made for indie comic and zine creators, where every
   comic gets the whole screen and a chance to be seen. Our very first creators get a Founder badge
   on their profile. Once they&rsquo;re gone, nobody else can get one.</p>
+  <p style="margin-top:18px"><a class="btn" href="#how">How to get your badge</a></p>
+  </div>
+  <img class="fphone" src="img/founders-phone.png" alt="InkScroll's feed on a phone, showing the comic Obu full screen" width="480" height="869">
 </section>
 
 <h2>What Founders get</h2>
@@ -123,7 +131,7 @@
     <p>Build your following while the app is small, before thousands of other creators arrive.</p></div>
 </div>
 
-<h2>How to get your badge</h2>
+<h2 id="how">How to get your badge</h2>
 <ol class="steps">
   <li><h3>Download InkScroll and sign up</h3>
     <p>Free on iPhone and Android.</p>

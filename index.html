@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InkScroll — your comic deserves to be seen</title><meta name="description" content="InkScroll is a free app for independent comic creators and their readers: every comic gets the full screen in a swipeable feed. Made by EZGames LLC."><link rel="icon" href="favicon.png" type="image/png"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InkScroll — your comic deserves to be seen</title><meta name="description" content="InkScroll is a free app for independent comic creators and their readers: every comic gets the full screen in a swipeable feed. Made by EZGames LLC."><meta property="og:type" content="website"><meta property="og:title" content="InkScroll — your comic deserves to be seen"><meta property="og:description" content="InkScroll is a free app for independent comic creators and their readers: every comic gets the full screen in a swipeable feed. Made by EZGames LLC."><meta property="og:image" content="https://darkware.us/img/founders-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://darkware.us/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://darkware.us/img/founders-og.jpg"><link rel="icon" href="favicon.png" type="image/png"><style>
   :root { --bg: #0d1117; --card: #1a1f2e; --line: #2a2f3e; --accent: #6c63ff;
           --text: #e9eaf0; --muted: #9a9db0; --accent-soft: rgba(108,99,255,0.16); }
   * { box-sizing: border-box; }
@@ -82,7 +82,9 @@
            color: var(--text); background: var(--card); border: 1px solid rgba(242,184,75,0.45);
            border-radius: 14px; padding: 14px 18px; margin: 0 0 28px; }
   .promo:hover { border-color: #f2b84b; }
-  .fhero { padding: 48px 0 24px; }
+  .fhero { padding: 40px 0 24px; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 28px; align-items: center; }
+  .fphone { justify-self: center; width: 300px; max-width: 100%; height: auto; }
+  #how { scroll-margin-top: 80px; }
   .fhero h1 { font-size: 40px; line-height: 1.12; letter-spacing: -0.5px; margin: 16px 0 10px; }
   .fhero h1 span { color: #f2b84b; }
   .fhero .lead { font-size: 18px; color: var(--muted); max-width: 640px; }
@@ -99,6 +101,8 @@
   .fine { color: var(--muted); font-size: 14px; }
   .fine li { margin: 6px 0; }
   @media (max-width: 760px) {
+    .fhero { grid-template-columns: 1fr; }
+    .fphone { width: 240px; }
     .fhero h1 { font-size: 30px; }
     .perks { grid-template-columns: 1fr; }
   }
@@ -143,7 +147,7 @@
   profile. InkScroll takes no cut, and you keep ownership of your work.</p>
   <div class="stores"><a class="btn" href="https://apps.apple.com/app/id6830291674">Download on the App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.inkscroll.app">Get it on Google Play</a></div>
   <p class="avail">For ages 18 and over. Not available in mainland China.</p>
-  <div class="shots"><img src="img/shot-discovery.jpg" alt="InkScroll Discovery tab: a full-screen comic page with genre filters above it" width="540" height="960" loading="lazy"><img src="img/shot-genres.jpg" alt="Browsing indie comics by genre in InkScroll" width="540" height="960" loading="lazy"></div>
+  <div class="shots"><img src="img/shot-discovery.jpg" alt="InkScroll Discovery tab: a full-screen comic page with genre filters above it" width="540" height="960" loading="lazy"><img src="img/shot-reader.jpg" alt="The InkScroll reader showing a full comic issue" width="540" height="960" loading="lazy"><img src="img/shot-genres.jpg" alt="Browsing indie comics by genre in InkScroll" width="540" height="960" loading="lazy"></div>
 </section>
 
 <h2>Support</h2>

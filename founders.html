@@ -98,7 +98,9 @@
   .steps h3 { margin: 0 0 6px; font-size: 17px; color: #fff; }
   .steps p { margin: 0; color: var(--muted); }
   .steps .stores { margin-top: 12px; }
-  .heroacts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; }
+  .heroacts { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin-top: 18px; }
+  .herostores { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+  .heroacts .btn { margin: 0; }
   .heroacts .stores { margin: 0; }
   .deadline { color: #f2b84b; font-weight: 700; }
   .fine { color: var(--muted); font-size: 14px; }
@@ -119,7 +121,7 @@
   comic gets the whole screen and a chance to be seen. Creators who post a comic
   <span class="deadline">by December&nbsp;31, 2026</span> get a Founder badge on their profile.
   After that, nobody else can get one.</p>
-  <div class="heroacts"><a class="btn" href="#how">How to get your badge</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.inkscroll.app">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6830291674">Download on the App Store</a></div>
+  <div class="heroacts"><a class="btn" href="#how">How to get your badge</a><div class="herostores"><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.inkscroll.app">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6830291674">Download on the App Store</a></div></div>
   </div>
   <img class="fphone" src="img/founders-phone.png" alt="InkScroll's feed on a phone, showing the comic Obu full screen" width="480" height="869">
 </section>
